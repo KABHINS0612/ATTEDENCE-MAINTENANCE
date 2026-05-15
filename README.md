@@ -1,4 +1,4 @@
-# ATTENDANCE MAINTENANCE — Full Stack AI Attendance Management System
+# ATTENDANCE MAINTENANCE — JAVA Full Stack AI Attendance Management System
 
 ## Project Structure
 
